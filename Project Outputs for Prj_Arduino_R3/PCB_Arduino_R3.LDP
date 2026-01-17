@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\Public\Documents\Altium\Prj_Arduino_R3\PCB_Arduino_R3.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb_arduino_r3-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb_arduino_r3-slotholes.txt|DrillLayers=gtl,gbl
